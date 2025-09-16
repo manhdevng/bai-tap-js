@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 5</title>
+</head>
+<body>
+    <button id="startButton">Bắt đầu</button>
+    <button id="stopButton">Dừng lại</button>
+    <script>
+        let intervalId;
+
+        document
+        .getElementById("startButton")
+        .addEventListener("click", function () {
+            if (!intervalId) {
+            intervalId = setInterval(function () {
+                alert("Hello JavaScript");
+            }, 2000);
+            }
+        });
+
+        document
+        .getElementById("stopButton")
+        .addEventListener("click", function () {
+            clearInterval(intervalId);
+            intervalId = null;
+        });
+    </script>
+</body>
+</html>
